@@ -1,0 +1,9 @@
+title: Scholarlify Quick Reference
+description: Short reference pages on scholarships and education loans for students in India, published by Scholarlify.
+url: https://scholarlifycom-ship-it.github.io
+theme: minima
+permalink: /:title/
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
