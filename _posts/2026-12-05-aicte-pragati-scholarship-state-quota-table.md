@@ -4,7 +4,7 @@ title: "AICTE Pragati Scholarship: Amount, Years and State Quotas"
 description: "AICTE Pragati Scholarship for girls: amount by course and entry, and degree and diploma quotas in large states."
 ---
 
-AICTE Pragati pays Rs 50,000 a year to girls in AICTE-approved technical courses with family income up to Rs 8 lakh. The 2026-27 NSP student deadline was 31 October 2026.
+AICTE Pragati pays Rs 50,000 a year to girls in AICTE-approved technical courses with family income up to Rs 8 lakh. NSP shows 2026-27 student applications open until 31 December 2026 and institute verification until 15 January 2027.
 
 ## Years of support
 
@@ -34,4 +34,4 @@ There are 5,000 awards each for degree and diploma. Eligible girls from the Nort
 
 Read the [AICTE Pragati guide](https://scholarlify.com/b/127/aicte-pragati-scholarship).
 
-Details are as listed on Scholarlify on 5 December 2026. Dates and rules can change, so confirm them on the official page before applying.
+NSP dates were checked on the portal on 15 December 2026. Other details are as listed on Scholarlify on 5 December 2026. Dates and rules can change, so confirm them on the official page before applying.
