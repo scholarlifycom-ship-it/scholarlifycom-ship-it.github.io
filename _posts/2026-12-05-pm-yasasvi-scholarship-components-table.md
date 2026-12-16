@@ -15,7 +15,12 @@ PM YASASVI covers OBC, EBC and DNT students with family income up to Rs 2.5 lakh
 
 ## Dates
 
-The NSP deadline for the two Top Class components was 31 October 2026. State portals set their own dates.
+| Component on NSP | Student applications |
+| --- | --- |
+| Top Class School | Open until 31 December 2026 |
+| Top Class College | Closed on 11 December 2026 |
+
+For Top Class School, NSP says students from Rajasthan, Kerala and Karnataka need to wait a little longer before they can apply. State portals set their own dates for the other two components.
 
 ## Not covered
 
@@ -23,4 +28,4 @@ SC and ST students, who have separate schemes.
 
 Read the [PM YASASVI guide](https://scholarlify.com/b/123/pm-yasasvi-scholarship).
 
-Details are as listed on Scholarlify on 5 December 2026. Dates and rules can change, so confirm them on the official page before applying.
+NSP dates were checked on the portal on 16 December 2026. Other details are as listed on Scholarlify on 5 December 2026. Dates and rules can change, so confirm them on the official page before applying.
