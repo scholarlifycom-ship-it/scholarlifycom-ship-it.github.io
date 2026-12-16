@@ -20,8 +20,8 @@ Family income often decides which scholarships you can apply for. Find your fami
 
 ## Are these open now?
 
-Student applications for all three have closed for 2026-27. Pragati and the Central Sector Scholarship closed on 31 October 2026, and the Means-cum-Merit scholarship closed on 15 November 2026. Dates are sometimes extended, so check the National Scholarship Portal.
+Yes. The National Scholarship Portal shows student applications for all three open until 31 December 2026. For the Means-cum-Merit scholarship, institute verification closed on 30 November 2026, so ask your school whether it can still verify a new form.
 
 The [top scholarships guide](https://scholarlify.com/b/18/top-scholarships-indian-students-guide) explains each one. Girls can also compare [government scholarships for girl students](https://scholarlify.com/b/5/government-scholarships-for-girl-students-india).
 
-Details are as listed on Scholarlify on 4 December 2026. Dates and rules can change, so confirm them on the official page before applying.
+NSP dates were checked on the portal on 16 December 2026. Other details are as listed on Scholarlify on 4 December 2026. Dates and rules can change, so confirm them on the official page before applying.
