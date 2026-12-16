@@ -4,7 +4,7 @@ title: "3M Shine On Scholarship Form: Submission Checklist"
 description: "A checklist for girls in Classes 9 to 12 applying for the 3M Scotch-Brite Shine On Scholarship 2026-27."
 ---
 
-The 3M Scotch-Brite Shine On Scholarship 2026-27 is for girls in Classes 9 to 12. It closes on 15 December 2026. Go through this list before you press submit.
+The 3M Scotch-Brite Shine On Scholarship 2026-27 is for girls in Classes 9 to 12. It closes on 31 December 2026. Go through this list before you press submit.
 
 ## Eligibility
 
@@ -31,4 +31,4 @@ Save the confirmation. Applying does not guarantee the scholarship, because ever
 
 Apply on the [scholarship page](https://scholarlify.com/s/SCBRSP26/scotch-brite-scholarship-for-girls-2026-27). The [application guide](https://scholarlify.com/b/37/apply-for-3m-scotch-brite-scholarship) explains the form section by section.
 
-Details are as listed on Scholarlify on 4 December 2026. Dates and rules can change, so confirm them on the official page before applying.
+Dates were corrected on 16 December 2026. Other details are as listed on Scholarlify on 4 December 2026. Dates and rules can change, so confirm them on the official page before applying.
