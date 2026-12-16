@@ -29,10 +29,13 @@ NMMS pays Rs 12,000 a year to Class 9 to 12 students in government, aided and lo
 | Event | Date |
 | --- | --- |
 | NSP opened | 1 June 2026 |
-| Student applications | 31 October 2026 |
+| Student applications | Open until 31 December 2026 |
+| Institute verification | Closed on 30 November 2026 |
+
+NSP shows institute verification as already closed. Ask your school whether it can still verify a new form before you apply.
 
 One lakh fresh awards are made each year.
 
 Read the [NMMS guide](https://scholarlify.com/b/124/national-means-cum-merit-scholarship).
 
-Details are as listed on Scholarlify on 5 December 2026. Dates and rules can change, so confirm them on the official page before applying.
+NSP dates were checked on the portal on 16 December 2026. Other details are as listed on Scholarlify on 5 December 2026. Dates and rules can change, so confirm them on the official page before applying.
